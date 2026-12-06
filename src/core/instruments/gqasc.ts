@@ -1,0 +1,46 @@
+import type { InstrumentDefinition } from '../types';
+
+export const gqascInstrument: InstrumentDefinition = {
+  id: 'gqasc',
+  code: 'GQ-ASC',
+  name: 'Cuestionario del Espectro Autista para Mujeres Adultas (GQ-ASC Modificado)',
+  shortName: 'GQ-ASC (Fenotipo Femenino)',
+  block: 'tea',
+  blockOrder: 4,
+  estimatedMinutes: 4,
+  conditionalReason: 'gqasc_female_phenotype',
+  instructions:
+    'Este cuestionario está orientado a identificar conductas y habilidades asociadas al espectro autista en mujeres adultas y personas con fenotipo femenino. Lea cada enunciado e indique en qué medida está de acuerdo o en desacuerdo.',
+  responseFormat: 'likert',
+  defaultOptions: [
+    { value: 1, label: 'Totalmente en desacuerdo', shortLabel: '1 Tot. desacuerdo' },
+    { value: 2, label: 'Algo en desacuerdo', shortLabel: '2 Algo desacuerdo' },
+    { value: 3, label: 'Algo de acuerdo', shortLabel: '3 Algo acuerdo' },
+    { value: 4, label: 'Totalmente de acuerdo', shortLabel: '4 Tot. acuerdo' },
+  ],
+  sourceCitation:
+    'Brown, C. M., Attwood, T., Garnett, M., & Stokes, M. A. (2020). Autism in Adulthood, 2(3), 216–226.',
+  items: [
+    { id: 'gqasc_1', number: 1, text: 'Disfruto de los mundos de fantasía.', section: 'Imaginación y juego', subscale: 'imaginacion', reversed: true },
+    { id: 'gqasc_2', number: 2, text: 'Me interesa la ficción.', section: 'Imaginación y juego', subscale: 'imaginacion', reversed: true },
+    { id: 'gqasc_3', number: 3, text: 'Cuando tenía entre 5 y 12 años, jugaba con tanta imaginación como otras niñas.', section: 'Imaginación y juego', subscale: 'imaginacion', reversed: true },
+    { id: 'gqasc_4', number: 4, text: 'Cuando tenía entre 5 y 12 años, tenía amigos imaginarios o animales imaginarios.', section: 'Imaginación y juego', subscale: 'imaginacion', reversed: true },
+    { id: 'gqasc_5', number: 5, text: 'Cuando tenía entre 5 y 12 años, armaba mis propias escenografías o montajes complejos con juguetes.', section: 'Imaginación y juego', subscale: 'imaginacion', reversed: true },
+    { id: 'gqasc_6', number: 6, text: 'Copio o "clono" mi forma de ser a partir de otras mujeres.', section: 'Camuflaje', subscale: 'camuflaje', reversed: false },
+    { id: 'gqasc_7', number: 7, text: 'Observo con mucha atención cómo socializan otras mujeres.', section: 'Camuflaje', subscale: 'camuflaje', reversed: false },
+    { id: 'gqasc_8', number: 8, text: 'Me siento atraída por mujeres de personalidad fuerte que me indican qué hacer.', section: 'Camuflaje', subscale: 'camuflaje', reversed: false },
+    { id: 'gqasc_9', number: 9, text: 'Adopto una personalidad diferente según la situación en la que me encuentre.', section: 'Camuflaje', subscale: 'camuflaje', reversed: false },
+    { id: 'gqasc_10', number: 10, text: 'Tengo apego a ciertos objetos o muñecos (p. ej., un peluche favorito, almohada o trozo de tela) que llevo, toco o froto para calmarme.', section: 'Sensibilidades sensoriales', subscale: 'sensorial', reversed: false },
+    { id: 'gqasc_11', number: 11, text: 'Expresaba malestar durante el aseo personal (p. ej., peleaba o lloraba al cortarme las uñas, el pelo o peinarme) o cuando me tocan (p. ej., cuando alguien me toca los pies).', section: 'Sensibilidades sensoriales', subscale: 'sensorial', reversed: false },
+    { id: 'gqasc_12', number: 12, text: 'Algunas situaciones sociales me dejan sin palabras (mutismo situacional).', section: 'Sensibilidades sensoriales', subscale: 'sensorial', reversed: false },
+    { id: 'gqasc_13', number: 13, text: 'Me generan malestar ciertos olores o evito ciertos sabores que forman parte habitual de la alimentación.', section: 'Sensibilidades sensoriales', subscale: 'sensorial', reversed: false },
+    { id: 'gqasc_14', number: 14, text: 'Logro socializar bastante bien durante un rato, pero luego me siento exhausta.', section: 'Socialización', subscale: 'socializacion', reversed: false },
+    { id: 'gqasc_15', number: 15, text: 'A menudo pongo una "máscara" facial que oculta mi confusión social.', section: 'Socialización', subscale: 'socializacion', reversed: false },
+    { id: 'gqasc_16', number: 16, text: 'Experimento emociones muy intensas.', section: 'Socialización', subscale: 'socializacion', reversed: false },
+    { id: 'gqasc_17', number: 17, text: 'Pido disculpas cuando cometo un error social.', section: 'Socialización', subscale: 'socializacion', reversed: false },
+    { id: 'gqasc_18', number: 18, text: 'Cuando tenía entre 5 y 12 años, prefería jugar con juguetes considerados para niñas.', section: 'Intereses', subscale: 'intereses', reversed: true },
+    { id: 'gqasc_19', number: 19, text: 'Cuando tenía entre 5 y 12 años, prefería jugar con juguetes considerados para niños.', section: 'Intereses', subscale: 'intereses', reversed: false },
+    { id: 'gqasc_20', number: 20, text: 'Mis intereses eran avanzados para mi edad (p. ej., ópera u otros temas complejos).', section: 'Intereses', subscale: 'intereses', reversed: false },
+    { id: 'gqasc_21', number: 21, text: 'Tengo talento para la música.', section: 'Intereses', subscale: 'intereses', reversed: false },
+  ],
+};

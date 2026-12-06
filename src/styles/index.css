@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FAF9F6;
+  --color-paper-card: #FFFFFF;
+  --color-paper-muted: #F1EFEA;
+  --color-ink: #1E242B;
+  --color-ink-muted: #525D68;
+  --color-teal-calm: #2F6F6D;
+  --color-teal-soft: #E5F1F0;
+  --color-border-soft: #DFDBD2;
+}
+
+:root {
+  color-scheme: light;
+  --bg-page: #FAF9F6;
+  --bg-card: #FFFFFF;
+  --bg-muted: #F1EFEA;
+  --text-main: #1E242B;
+  --text-muted: #4F5A65;
+  --border-color: #DCD7CD;
+  --accent: #2F6F6D;
+  --accent-soft: #E5F1F0;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-page: #15191D;
+  --bg-card: #1D2329;
+  --bg-muted: #262E36;
+  --text-main: #ECEFF2;
+  --text-muted: #AEB8C2;
+  --border-color: #343F4A;
+  --accent: #5FA8A5;
+  --accent-soft: #1F3636;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.text-lg-mode {
+  font-size: 1.125rem;
+}
+
+.text-lg-mode h1 { font-size: 2rem; }
+.text-lg-mode h2 { font-size: 1.5rem; }
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}

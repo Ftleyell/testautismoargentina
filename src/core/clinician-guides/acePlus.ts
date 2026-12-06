@@ -1,0 +1,175 @@
+export interface AcePlusSymptomItem {
+  id: string;
+  number: number;
+  domain: 'inatencion' | 'hiperactividad_impulsividad';
+  question: string;
+  homeProbe: string;
+  workProbe: string;
+}
+
+export const ACE_PLUS_SYMPTOMS: AcePlusSymptomItem[] = [
+  // Inatención (1-9)
+  {
+    id: 'ace_1',
+    number: 1,
+    domain: 'inatencion',
+    question: '¿A menudo no presta atención suficiente a los detalles o comete errores por descuido?',
+    homeProbe: 'Tareas domésticas incompletas, errores por no leer instrucciones, descuidos al estudiar de chico/a.',
+    workProbe: 'Informes o trámites con errores evitables, evitación de tareas administrativas tediosas o perfeccionismo rígido compensatorio.',
+  },
+  {
+    id: 'ace_2',
+    number: 2,
+    domain: 'inatencion',
+    question: '¿A menudo tiene dificultades para mantener la atención en tareas o actividades?',
+    homeProbe: 'Abandona libros, películas o trámites (salvo hiperfoco en temas de gran interés).',
+    workProbe: 'Le cuesta sostener tareas repetitivas o monótonas; requería recordatorios frecuentes en la escuela.',
+  },
+  {
+    id: 'ace_3',
+    number: 3,
+    domain: 'inatencion',
+    question: '¿A menudo parece no escuchar cuando se le habla directamente?',
+    homeProbe: 'Parece "en otro mundo" o soñando despierto/a; olvida indicaciones verbales recién dadas.',
+    workProbe: 'Necesita que le repitan consignas o las dividan en pasos; en la escuela lo/a sentaban adelante.',
+  },
+  {
+    id: 'ace_4',
+    number: 4,
+    domain: 'inatencion',
+    question: '¿A menudo no sigue las instrucciones y no logra finalizar sus tareas u obligaciones?',
+    homeProbe: 'Deja proyectos sin terminar una vez pasada la novedad; saltea pasos de manuales.',
+    workProbe: 'Incumplimiento de consignas o entregas incompletas en trabajo/estudio.',
+  },
+  {
+    id: 'ace_5',
+    number: 5,
+    domain: 'inatencion',
+    question: '¿A menudo tiene dificultades para organizar tareas y actividades?',
+    homeProbe: 'Desorden crónico, manejo caótico de papeles, llegar siempre tarde o sobre la hora.',
+    workProbe: 'Pérdida de plazos críticos, notas desestructuradas, dificultad para gestionar el tiempo.',
+  },
+  {
+    id: 'ace_6',
+    number: 6,
+    domain: 'inatencion',
+    question: '¿A menudo evita, le disgusta o se resiste a dedicarse a tareas que requieren esfuerzo mental sostenido?',
+    homeProbe: 'Posterga pagar cuentas, trámites impositivos o tareas largas; de chico/a evitaba deberes extensos.',
+    workProbe: 'Procrastinación intensa frente a tareas monótonas o informes extensos.',
+  },
+  {
+    id: 'ace_7',
+    number: 7,
+    domain: 'inatencion',
+    question: '¿A menudo pierde objetos necesarios para ciertas tareas o actividades?',
+    homeProbe: 'Extravía llaves, celular, billetera, tarjeta SUBE o recuerda con angustia no saber dónde dejó el auto.',
+    workProbe: 'Olvida documentos, herramientas o credenciales; de chico/a perdía útiles y camperas.',
+  },
+  {
+    id: 'ace_8',
+    number: 8,
+    domain: 'inatencion',
+    question: '¿A menudo se distrae con facilidad por estímulos externos o pensamientos ajenos a la tarea?',
+    homeProbe: 'Se desconcentra con ruidos de fondo o la TV; inicia múltiples proyectos en simultáneo.',
+    workProbe: 'Se distrae en oficinas abiertas o usa ruido blanco / urgencias de último minuto para activarse.',
+  },
+  {
+    id: 'ace_9',
+    number: 9,
+    domain: 'inatencion',
+    question: '¿A menudo es descuidado/a u olvidadizo/a en las actividades cotidianas?',
+    homeProbe: 'Olvida turnos, compras de una lista o rutinas básicas sin recordatorios.',
+    workProbe: 'Olvida reuniones, fechas de entrega o revisar su propia agenda.',
+  },
+  // Hiperactividad / Impulsividad (10-18)
+  {
+    id: 'ace_10',
+    number: 10,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo mueve en exceso manos o pies, o se remueve en su asiento?',
+    homeProbe: 'Tamborilea, mueve las piernas, se muerde las uñas o juega con objetos incluso viendo TV.',
+    workProbe: 'Inquietud visible en reuniones; en la escuela le llamaban la atención por moverse en la silla.',
+  },
+  {
+    id: 'ace_11',
+    number: 11,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo abandona su asiento en situaciones en las que se espera que permanezca sentado/a?',
+    homeProbe: 'Le cuesta permanecer sentado/a en cenas, cine o viajes largos.',
+    workProbe: 'Se siente "atrapado/a" en reuniones largas; de chico/a buscaba excusas para levantarse en clase.',
+  },
+  {
+    id: 'ace_12',
+    number: 12,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo siente una inquietud física difícil de controlar que le genera malestar?',
+    homeProbe: 'Sensación interna de agitación constante en la adultez; de chico/a trepaba o corría sin parar.',
+    workProbe: 'Evita trabajos sedentarios; camina de un lado a otro o sobrecarga tareas en simultáneo.',
+  },
+  {
+    id: 'ace_13',
+    number: 13,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo tiene dificultades para dedicarse tranquilamente a actividades recreativas?',
+    homeProbe: 'Le cuesta quedarse quieto/a en casa; habla fuerte o interrumpe durante películas.',
+    workProbe: 'Dificultad para trabajar en silencio por cuenta propia.',
+  },
+  {
+    id: 'ace_14',
+    number: 14,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo presenta actividad motora excesiva o sensación de estar siempre "en marcha"?',
+    homeProbe: 'No logra desconectarse ni relajarse para dormir; vacaciones agotadoras; de chico/a era "un torbellino".',
+    workProbe: 'Ritmo frenético o estilo "trabajólico"; dificultad para cortar al final del día.',
+  },
+  {
+    id: 'ace_15',
+    number: 15,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo precipita respuestas antes de que se hayan terminado de formular las preguntas?',
+    homeProbe: 'Termina las frases de otros; siente que los demás hablan demasiado lento.',
+    workProbe: 'Responde antes de tiempo en reuniones o sin filtro; de chico/a contestaba sin levantar la mano.',
+  },
+  {
+    id: 'ace_16',
+    number: 16,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo tiene dificultad para inhibir conductas y/o esperar su turno?',
+    homeProbe: 'Impaciencia extrema en filas, tránsito o cajeros; reacciones emocionales bruscas ante demoras.',
+    workProbe: 'Cambia de empleo por frustración, fija plazos irreales o le cuesta respetar turnos.',
+  },
+  {
+    id: 'ace_17',
+    number: 17,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo interrumpe o se entromete en las actividades o conversaciones de otras personas?',
+    homeProbe: 'Invade conversaciones o usa cosas ajenas sin pedir permiso por impulsividad.',
+    workProbe: 'Conflictos laborales por interrumpir o invadir espacios y tiempos ajenos.',
+  },
+  {
+    id: 'ace_18',
+    number: 18,
+    domain: 'hiperactividad_impulsividad',
+    question: '¿A menudo habla en exceso sin ajustarse adecuadamente a las normas sociales?',
+    homeProbe: 'Habla por encima de otros o realiza monólogos interminables.',
+    workProbe: 'Percepción de acaparar reuniones; de chico/a lo/a retaban por charlar durante las pruebas.',
+  },
+];
+
+export const ACE_PLUS_COMORBIDITIES: string[] = [
+  'Trastorno del Espectro Autista (TEA)',
+  'Dificultades específicas del aprendizaje / cognitivas',
+  'Trastornos del habla y del lenguaje',
+  'Trastorno de tics / Tourette',
+  'Traumatismo craneoencefálico',
+  'Trastornos de la personalidad',
+  'Trastorno negativista desafiante / de conducta (infancia)',
+  'Trastorno de Estrés Postraumático (TEPT)',
+  'Trastornos de ansiedad (fobia, pánico, social, TAG)',
+  'Trastorno Obsesivo-Compulsivo (TOC)',
+  'Depresión / distimia',
+  'Inestabilidad o desregulación emocional',
+  'Consumo problemático de sustancias',
+  'Trastorno bipolar',
+  'Trastornos de la conducta alimentaria',
+];
