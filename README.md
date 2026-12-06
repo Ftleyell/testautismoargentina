@@ -21,22 +21,4 @@ Aplicación web progresiva (**PWA 100% local-first**) gratuita, diseñada para f
 - **Accesibilidad neurodivergente**: tema cálido/oscuro, texto grande, reducción de animaciones, pausas suaves entre bloques, navegación por teclado (`1–7`, `Enter`, `←`).
 - **Informe Clínico A4 en PDF** generado íntegramente en el navegador (`@react-pdf/renderer`, carga diferida).
 
-## Scripts disponibles
 
-```bash
-npm install
-npm run dev                # Desarrollo local
-npm run typecheck          # Verificación estricta TypeScript
-npm run audit:instruments  # Verifica conteo, IDs y claves de los 16+2 instrumentos
-npm run test               # Tests unitarios y de UI (Vitest + Testing Library)
-npm run build              # Compilación estática + PWA
-npm run test:e2e           # Tests end-to-end (Playwright Chromium)
-```
-
-## Despliegue automático en GitHub Pages
-
-El repositorio incluye [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml):
-
-1. Subir la carpeta `suite/` como raíz de un repositorio en GitHub.
-2. En **Settings → Pages**, seleccionar **Build and deployment → Source: GitHub Actions**.
-3. Cada `push` a la rama `main` ejecuta automáticamente `typecheck`, `audit:instruments`, `test`, compila `dist/` con `VITE_BASE_PATH="/<repo>/"` y publica en `https://<usuario>.github.io/<repo>/`.
